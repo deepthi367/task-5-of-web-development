@@ -1,0 +1,106 @@
+/* Banner style */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  background-color: #f3f4f6;
+  margin: 0;
+  padding: 0;
+  color: #111827;
+}
+
+.banner {
+  background: linear-gradient(to right, #10b981, #3b82f6);
+  color: white;
+  padding: 2.5rem;
+  text-align: center;
+  border-radius: 1rem;
+  margin-bottom: 2rem;
+}
+
+/* Section titles */
+.section-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #111827;
+}
+
+/* Category cards */
+.category-card {
+  background: white;
+  padding: 1.5rem;
+  text-align: center;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Product card style */
+.product-card {
+  background: white;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* Product image (small, equal size like Amazon) */
+.product-card img {
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+  margin: 0 auto 0.5rem;
+}
+
+/* Product name */
+.product-card h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Price */
+.product-card p {
+  color: #059669;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+/* Buttons */
+.btn-green {
+  background: #10b981;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  transition: 0.2s;
+}
+
+.btn-green:hover {
+  background: #059669;
+}
+
+.btn-pink {
+  background: #ec4899;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  transition: 0.2s;
+}
+
+.btn-pink:hover {
+  background: #db2777;
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini E-Commerce</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md px-6 py-4 flex justify-between items-center sticky top-0 z-50">
+    <h1 class="text-2xl font-bold text-green-600">ShopLite</h1>
+    <div class="space-x-6">
+      <button onclick="showPage('home')" class="hover:text-green-600">Home</button>
+      <button onclick="showPage('wishlist')" class="hover:text-green-600">Wishlist</button>
+      <button onclick="showPage('cart')" class="hover:text-green-600">Cart</button>
+      <button onclick="showPage('orders')" class="hover:text-green-600">My Orders</button>
+    </div>
+  </nav>
+
+  <!-- Pages -->
+  <div id="pages">
+    <!-- Home Page -->
+    <section id="home" class="p-8 space-y-10">
+      <!-- Banner -->
+      <div class="banner">
+        <h2 class="text-3xl font-bold mb-2">Welcome to ShopLite</h2>
+        <p>Your mini Amazon-like shopping experience</p>
+      </div>
+
+      <!-- Categories -->
+      <div>
+        <h3 class="section-title">Categories</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div class="category-card">Electronics</div>
+          <div class="category-card">Fashion</div>
+          <div class="category-card">Books</div>
+          <div class="category-card">Toys</div>
+        </div>
+      </div>
+
+      <!-- Products -->
+      <div>
+        <h3 class="section-title">Featured Products</h3>
+        <div id="product-list" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8"></div>
+      </div>
+    </section>
+
+    <!-- Wishlist Page -->
+    <section id="wishlist" class="hidden p-8">
+      <h2 class="section-title">My Wishlist</h2>
+      <div id="wishlist-items" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- Cart Page -->
+    <section id="cart" class="hidden p-8">
+      <h2 class="section-title">My Cart</h2>
+      <div id="cart-items" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+      <div id="cart-total" class="mt-6 text-xl font-semibold"></div>
+    </section>
+
+    <!-- Orders Page -->
+    <section id="orders" class="hidden p-8">
+      <h2 class="section-title">My Orders</h2>
+      <div id="order-items" class="space-y-4"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
